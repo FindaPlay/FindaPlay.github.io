@@ -9,7 +9,6 @@ th { background: #efeaff; }
 a { color: #5a43c9; }
 hr { margin: 56px 0; border: none; border-top: 1px solid #ddd8ee; }
 ol.terms li { margin-bottom: 10px; }
-mark { background: #ffe58a; color: #5c3b00; padding: 0 3px; border-radius: 3px; }
 @media (max-width: 600px) {
   tr:first-child { display: none; }
   tr, td { display: block; }
